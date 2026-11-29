@@ -1,11 +1,10 @@
 # CIS 344 — Pharmacy Portal 2.0 (Fall 2026)
 
-**Completed Final Project — PHP, XAMPP, and MySQL/MariaDB**
+** Final Project — PHP, XAMPP, and MySQL/MariaDB**
 
 **Student:** Elaine Brea  
-**Course:** CIS 344  
-**Institution:** Lehman College  
-**Instructor:** Professor Yanilda Peralta Ramos  
+**Course:** CIS 344    
+**Instructor:** Yanilda Peralta Ramos  
 
 ## Project Overview
 
