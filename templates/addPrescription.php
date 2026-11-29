@@ -26,7 +26,7 @@
             <p></p>
             <button type="submit">Add Prescription</button>
         </form>
-        <p>The database insertion method is a student TODO.</p>
+        
     </main>
 </body>
 
