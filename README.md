@@ -1,6 +1,6 @@
 # CIS 344 — Pharmacy Portal 2.0 (Fall 2026)
 
-** Final Project — PHP, XAMPP, and MySQL/MariaDB**
+** Final Project **
 
 **Student:** Elaine Brea  
 **Course:** CIS 344    
